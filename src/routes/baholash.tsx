@@ -215,11 +215,10 @@ function TradeForm() {
                             setModel(m);
                             setModelOpen(false); // Collapses when selected
                           }}
-                          className={`flex items-center justify-between rounded-xl border p-2.5 text-left text-xs font-medium transition ${
-                            isSel
+                          className={`flex items-center justify-between rounded-xl border p-2.5 text-left text-xs font-medium transition ${isSel
                               ? "border-primary bg-primary text-primary-foreground font-bold"
                               : "border-border bg-card hover:bg-secondary text-foreground"
-                          }`}
+                            }`}
                         >
                           <span className="truncate">{m}</span>
                           {isSel && <Check className="h-3.5 w-3.5 shrink-0" />}
